@@ -103,12 +103,10 @@ export default function ChatBox() {
         <div ref={bottomRef} />
       </div>
 
-      {/* Error */}
       {error && (
         <p className="px-4 pb-1 text-sm text-red-500">{error}</p>
       )}
 
-      {/* Input row */}
       <div className="flex gap-2 p-4 border-t border-zinc-200 dark:border-zinc-700">
         <input
           ref={inputRef}
@@ -124,7 +122,7 @@ export default function ChatBox() {
           disabled={!canSend}
           className="px-4 py-2 rounded-xl bg-blue-500 text-white text-sm font-medium disabled:opacity-40 disabled:cursor-not-allowed hover:bg-blue-600 transition-colors"
         >
-          Send
+          Send Message
         </button>
       </div>
     </div>
