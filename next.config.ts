@@ -1,13 +1,10 @@
 import type { NextConfig } from "next";
+import path from "path";
 
 const nextConfig: NextConfig = {
-  async rewrites() {
-    return [
-      {
-        source: "/chat",
-        destination: "http://localhost:3001/chat",
-      },
-    ];
+  output: "standalone",
+  turbopack: {
+    root: path.resolve(__dirname),
   },
 };
 

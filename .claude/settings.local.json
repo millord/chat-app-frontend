@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /home/jmillord/Desktop/projects/interview/chat-app/chat-app-frontend status)",
+      "WebFetch(domain:rentry.co)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
